@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Boahene Tawiaah Yaa Tiwaa</title>
+  <meta name="description" content="Contact Boahene Tawiaah Yaa Tiwaa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Boahene Tawiaah Yaa Tiwaa</a>
+    <div class="nav-wrap">
+      <button class="icon-btn" id="theme-toggle" type="button">Dark mode</button>
+      <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+      <nav aria-label="Main">
+        <ul id="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section aria-labelledby="contact-title">
+      <h1 id="contact-title">Contact</h1>
+      <p>You can reach me directly or use the form below.</p>
+      <ul class="contact-list">
+        <li><strong>Name:</strong> Boahene Tawiaah Yaa Tiwaa</li>
+        <li><strong>Email:</strong> <a href="mailto:boahenetiwaa@gmail.com">boahenetiwaa@gmail.com</a></li>
+        <li><strong>Phone:</strong> <a href="tel:+233539449431">0539449431</a></li>
+      </ul>
+      <form id="contact-form" novalidate>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error">
+          <p class="error" id="name-error"></p>
+        </div>
+        <div class="field">
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error">
+          <p class="error" id="email-error"></p>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" aria-describedby="message-error"></textarea>
+          <p class="error" id="message-error"></p>
+        </div>
+        <button class="btn" type="submit">Send message</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Boahene Tawiaah Yaa Tiwaa. Computer Engineering, KNUST. Built with HTML, CSS and JavaScript.</p>
+  </footer>
+</body>
+</html>

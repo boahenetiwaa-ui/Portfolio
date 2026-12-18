@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Boahene Tawiaah Yaa Tiwaa</title>
+  <meta name="description" content="Portfolio of Boahene Tawiaah Yaa Tiwaa, a first-year Computer Engineering student at KNUST.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Boahene Tawiaah Yaa Tiwaa</a>
+    <div class="nav-wrap">
+      <button class="icon-btn" id="theme-toggle" type="button">Dark mode</button>
+      <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+      <nav aria-label="Main">
+        <ul id="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>I'm learning to build websites from scratch.</h1>
+        <p>I'm <strong>Boahene Tawiaah Yaa Tiwaa</strong>, a first-year Computer Engineering student at KNUST. I started learning HTML, CSS and JavaScript in Logical Web Class, and this site is my capstone project.</p>
+        <p>I'm practising how to build <span class="mark">simple pages that work on both a phone and a laptop</span>.</p>
+        <a class="btn" href="projects.html">See my projects</a>
+      </div>
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' fill='%231f6f5c'/%3E%3Ccircle cx='60' cy='46' r='20' fill='%23f2f5f7'/%3E%3Cpath d='M20 120c4-28 22-40 40-40s36 12 40 40z' fill='%23f2f5f7'/%3E%3C/svg%3E" alt="Portrait of Boahene Tawiaah Yaa Tiwaa">
+    </section>
+
+    <section aria-labelledby="skills-title">
+      <h2 id="skills-title">What I'm learning</h2>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Flexbox and Grid</li>
+        <li>Git and GitHub</li>
+        <li>Responsive design</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <p>I'm in my first year of Computer Engineering at KNUST. The course covers both hardware and software, and web development is one way I'm exploring the software side.</p>
+      <p>I'm still a beginner, so my pages are simple. I learn by building something, breaking it and fixing it. In this project I practised links, images, lists, a Flexbox and Grid layout, and JavaScript.</p>
+      <p>Want to say hello? <a href="contact.html">Send me a message</a>.</p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Boahene Tawiaah Yaa Tiwaa. Computer Engineering, KNUST. Built with HTML, CSS and JavaScript.</p>
+  </footer>
+</body>
+</html>
